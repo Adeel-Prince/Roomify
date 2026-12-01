@@ -1,5 +1,16 @@
+# here add gitignore files...
 .DS_Store
 .env
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+
+# env or local.env
+.DS_Store
+.env
+.env.local
 /node_modules/
 
 # React Router
