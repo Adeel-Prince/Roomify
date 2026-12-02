@@ -9,8 +9,19 @@ import { createProject, getProjects } from "../../lib/putter.action";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Roomify | AI-Powered 3D Architectural Visualization" },
+    {
+      name: "description",
+      content:
+        "Transform 2D architectural floor plans into stunning 3D visualizations with Roomify. Upload your plans, explore realistic renders, and compare designs with interactive sliders.",
+    },
+    {
+      name: "keywords",
+      content:
+        "Roomify, AI architecture, 3D architectural visualization, 2D to 3D floor plan, AI interior design, architectural rendering",
+    },
+    { name: "application-name", content: "Roomify" },
+    { name: "theme-color", content: "#0B1020" },
   ];
 }
 
@@ -161,11 +172,11 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              )
+              ),
             )}
           </div>
         </div>
       </section>
     </div>
-  )
+  );
 }
